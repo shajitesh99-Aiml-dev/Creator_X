@@ -1,0 +1,6 @@
+{
+  "name": "Creator_X",
+  "description": "A Tri_X Studios product. Create. Connect. Automate. AI-powered brand collaboration pipeline, outreach tracker, deliverables manager, calendar, and payment workspace for Instagram creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
